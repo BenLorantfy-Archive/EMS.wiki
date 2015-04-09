@@ -7,7 +7,7 @@ name|type|length
 * password|VARCHAR|255
 
 #SQL Syntax
->To insert:
+To insert:
 `INSERT INTO User (id, username, password, securityLevel) VALUES (3,'greg','password', 4);`
 * You **MUST** specify id. That is will be the id of user making change.
 * If that user does not exist, null will be added in "user_id" field of audit record.
