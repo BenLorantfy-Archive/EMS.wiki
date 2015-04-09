@@ -8,10 +8,14 @@ name|type|length
 
 #SQL Syntax
 To insert:
+
 `INSERT INTO User (id, username, password, securityLevel) VALUES (3,'greg','password', 4);`
 * You **MUST** specify id. That is will be the id of user making change.
 * If that user does not exist, null will be added in "user_id" field of audit record.
 * Actual record id will be generated with auto increment. You don't have to worry about it.
+
+***
+To Update:
 
 `UPDATE User SET
 id = 1,
