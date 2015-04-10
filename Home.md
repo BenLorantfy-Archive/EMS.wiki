@@ -5,6 +5,7 @@ name|type|length
 * id|INT|11
 * username|VARCHAR|255
 * password|VARCHAR|255
+* securityLevel|INT|11
 
 #SQL Syntax
 To insert:
