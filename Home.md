@@ -13,6 +13,8 @@ To insert:
 
 `INSERT INTO Company (id, corporationName, dateOfIncorporation) VALUES (2,'Bing','1992-03-3');`
 
+`INSERT INTO Contractor (id, company_id, buisnessNumber, contractStartDate, contractStopDate, fixedContractAmount) VALUES (2,3,'2281488', '2013-01-01', '2014-03-02', 12345.67);`
+
 * You **MUST** specify id. That is will be the id of user making change.
 * If that user does not exist, null will be added in "user_id" field of audit record.
 * Actual record id will be generated with auto increment. You don't have to worry about it.
